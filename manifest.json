@@ -1,0 +1,21 @@
+{
+  "name": "Pantau Banjir Staff JNNT",
+  "short_name": "Pantau JNNT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/512px-Coat_of_arms_of_Malaysia.svg.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Coat_of_arms_of_Malaysia.svg/512px-Coat_of_arms_of_Malaysia.svg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
